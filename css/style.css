@@ -1,0 +1,36 @@
+/* Garante que o scroll seja suave */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Ajuste do Banner Principal */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1920');
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+}
+
+/* Estilo para os depoimentos */
+#depoimentos {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+}
+
+/* Efeito nos cards para não ficarem estáticos */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* Responsividade básica */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
